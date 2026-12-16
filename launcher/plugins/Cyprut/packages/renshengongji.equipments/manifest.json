@@ -1,0 +1,13 @@
+{
+    "author": "renshengongji",
+    "localizations": {
+        "en-US": {
+            "name": "Test Equipment Pack",
+            "description": "Minimal equipment package for testing the package install flow"
+        },
+        "zh-Hans": {
+            "name": "测试装备包",
+            "description": "用于测试数据包安装流程的最小装备包"
+        }
+    }
+}
