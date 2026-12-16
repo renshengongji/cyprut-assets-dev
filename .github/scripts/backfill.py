@@ -16,7 +16,8 @@ version.json and is never touched here, so an automatic backfill can never clobb
 a manual edit.
 
 The asset naming convention is v<version>.zip, and one release holds every version
-of a single plugin (tag plugin/<id>) or the Launcher itself (tag launcher).
+of a single plugin (tag plugin/<id>), a data package of a plugin
+(tag plugin/<id>/package/<package-id>) or the Launcher itself (tag launcher).
 
 Besides the release metadata this script keeps one directory of Launcher release
 notes per version: launcher/update/changelog/<version>/<locale>.json. It is a
@@ -66,10 +67,17 @@ def version_dir_for(tag: str, asset_name: str) -> Path | None:
     if tag == "launcher":
         return ROOT / "launcher" / "update"
     if tag.startswith("plugin/"):
-        plugin = tag[len("plugin/"):]
-        if not plugin:
+        rest = tag[len("plugin/"):]
+        if not rest:
             return None
-        return ROOT / "launcher" / "plugins" / plugin / "versions" / version
+        if "/package/" in rest:
+            plugin, package = rest.split("/package/", 1)
+            if not plugin or not package or "/" in package:
+                return None
+            return ROOT / "launcher" / "plugins" / plugin / "packages" / package / "versions" / version
+        if "/" in rest:
+            return None
+        return ROOT / "launcher" / "plugins" / rest / "versions" / version
     return None
 
 

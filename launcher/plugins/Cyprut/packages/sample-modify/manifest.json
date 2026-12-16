@@ -1,0 +1,13 @@
+{
+    "author": "renshengongji",
+    "localizations": {
+        "en-US": {
+            "name": "Sample Modify",
+            "description": "Development-only sample package for modifyCharacters"
+        },
+        "zh-Hans": {
+            "name": "示例修改包",
+            "description": "仅用于开发测试的 modifyCharacters 示例包"
+        }
+    }
+}
