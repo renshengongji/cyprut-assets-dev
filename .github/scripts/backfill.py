@@ -17,13 +17,21 @@ a manual edit.
 
 The asset naming convention is v<version>.zip, and one release holds every version
 of a single plugin (tag plugin/<id>), a data package of a plugin
-(tag plugin/<id>/package/<package-id>) or the Launcher itself (tag launcher).
+(tag package/<id>/<package-id>) or the Launcher itself (tag launcher).
+
+Each release kind lives in its own tag namespace so no tag can ever be a path
+prefix of another (git refs cannot be both a file and a directory):
+
+    plugin/<id>                    plugin versions
+    package/<id>/<package-id>      data package versions
+    media/plugin/<id>              plugin media previews
+    media/package/<id>/<package-id>  data package media previews
 
 Media previews (thumbnail + gallery) live in their own releases, one zip per
 locale:
 
-    tag plugin/<id>/media                       assets <culture>.zip
-    tag plugin/<id>/package/<package-id>/media  assets <culture>.zip
+    tag media/plugin/<id>                    assets <culture>.zip
+    tag media/package/<id>/<package-id>      assets <culture>.zip
 
 Each zip holds thumbnail.<ext> and gallery/*. Their metadata is collected in a
 generated release.json next to manifest.json (same directory as manifest.json),
@@ -82,38 +90,34 @@ def version_dir_for(tag: str, asset_name: str) -> Path | None:
         return ROOT / "launcher" / "update"
     if tag.startswith("plugin/"):
         rest = tag[len("plugin/"):]
-        if not rest:
-            return None
-        if "/package/" in rest:
-            plugin, package = rest.split("/package/", 1)
-            if not plugin or not package or "/" in package:
-                return None
-            return ROOT / "launcher" / "plugins" / plugin / "packages" / package / "versions" / version
-        if "/" in rest:
+        if not rest or "/" in rest:
             return None
         return ROOT / "launcher" / "plugins" / rest / "versions" / version
+    if tag.startswith("package/"):
+        parts = tag[len("package/"):].split("/")
+        if len(parts) != 2 or not all(parts):
+            return None
+        plugin, package = parts
+        return ROOT / "launcher" / "plugins" / plugin / "packages" / package / "versions" / version
     return None
 
 
 def media_entity_dir_for(tag: str) -> Path | None:
     """Map a media release tag onto the plugin/package directory that owns it.
 
-    Media releases use tag plugin/<id>/media (plugins) or
-    plugin/<id>/package/<package-id>/media (data packages).
+    Media releases use tag media/plugin/<id> (plugins) or
+    media/package/<id>/<package-id> (data packages).
     """
-    if not tag.endswith("/media"):
+    if tag.startswith("media/plugin/"):
+        rest = tag[len("media/plugin/"):]
+        if rest and "/" not in rest:
+            return ROOT / "launcher" / "plugins" / rest
         return None
-    rest = tag[: -len("/media")]
-    if not rest.startswith("plugin/"):
-        return None
-    rest = rest[len("plugin/"):]
-    if "/package/" in rest:
-        plugin, package = rest.split("/package/", 1)
-        if plugin and package and "/" not in package:
+    if tag.startswith("media/package/"):
+        parts = tag[len("media/package/"):].split("/")
+        if len(parts) == 2 and all(parts):
+            plugin, package = parts
             return ROOT / "launcher" / "plugins" / plugin / "packages" / package
-        return None
-    if rest and "/" not in rest:
-        return ROOT / "launcher" / "plugins" / rest
     return None
 
 
