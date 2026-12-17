@@ -19,6 +19,20 @@ The asset naming convention is v<version>.zip, and one release holds every versi
 of a single plugin (tag plugin/<id>), a data package of a plugin
 (tag plugin/<id>/package/<package-id>) or the Launcher itself (tag launcher).
 
+Media previews (thumbnail + gallery) live in their own releases, one zip per
+locale:
+
+    tag plugin/<id>/media                       assets <culture>.zip
+    tag plugin/<id>/package/<package-id>/media  assets <culture>.zip
+
+Each zip holds thumbnail.<ext> and gallery/*. Their metadata is collected in a
+generated release.json next to manifest.json (same directory as manifest.json),
+under a "media" key:
+
+    {"media": {"en-US": {"url": ..., "hash": ..., "size": ..., "lastModified": ...}, ...}}
+
+The entity-level release.json is bot-owned; other keys in it are preserved.
+
 Besides the release metadata this script keeps one directory of Launcher release
 notes per version: launcher/update/changelog/<version>/<locale>.json. It is a
 snapshot of the hand-written launcher/update/changelog/<locale>.json taken while
@@ -79,6 +93,76 @@ def version_dir_for(tag: str, asset_name: str) -> Path | None:
             return None
         return ROOT / "launcher" / "plugins" / rest / "versions" / version
     return None
+
+
+def media_entity_dir_for(tag: str) -> Path | None:
+    """Map a media release tag onto the plugin/package directory that owns it.
+
+    Media releases use tag plugin/<id>/media (plugins) or
+    plugin/<id>/package/<package-id>/media (data packages).
+    """
+    if not tag.endswith("/media"):
+        return None
+    rest = tag[: -len("/media")]
+    if not rest.startswith("plugin/"):
+        return None
+    rest = rest[len("plugin/"):]
+    if "/package/" in rest:
+        plugin, package = rest.split("/package/", 1)
+        if plugin and package and "/" not in package:
+            return ROOT / "launcher" / "plugins" / plugin / "packages" / package
+        return None
+    if rest and "/" not in rest:
+        return ROOT / "launcher" / "plugins" / rest
+    return None
+
+
+def media_culture(asset_name: str) -> str | None:
+    """Return the locale of a media archive (<culture>.zip), or None."""
+    if not asset_name.endswith(".zip"):
+        return None
+    culture = asset_name[: -len(".zip")]
+    if culture and all(c.isalnum() or c == "-" for c in culture):
+        return culture
+    return None
+
+
+def media_entry(asset: dict, path: Path) -> dict:
+    digest = asset.get("digest") or ""
+    if not digest.startswith("sha256:"):
+        raise SystemExit(f"{path}: asset {asset['name']} has no sha256 digest (got {digest!r})")
+    return {
+        "url": asset["browser_download_url"],
+        "hash": digest,
+        "size": asset["size"],
+        "lastModified": asset["updated_at"],
+    }
+
+
+def apply_media(entity_dir: Path, media: dict[str, dict]) -> Path | None:
+    """Write the media entries into <entity_dir>/release.json (next to manifest.json).
+
+    Only the "media" key is managed here; other keys in the file are preserved for
+    future release-level metadata. Returns the path when the file changed.
+    """
+    path = entity_dir / "release.json"
+    data = json.loads(path.read_text(encoding="utf-8-sig")) if path.is_file() else {}
+    if not isinstance(data, dict):
+        data = {}
+    before = json.dumps(data, sort_keys=True)
+    if media:
+        data["media"] = {culture: media[culture] for culture in sorted(media)}
+    else:
+        data.pop("media", None)
+    if json.dumps(data, sort_keys=True) == before:
+        return None
+    if not data:
+        if path.is_file():
+            path.unlink()
+            return path
+        return None
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return path
 
 
 def apply(path: Path, asset: dict) -> bool:
@@ -153,7 +237,17 @@ def main() -> int:
             failed.append(tag)
             continue
 
+        media_dir = media_entity_dir_for(tag)
+        media: dict[str, dict] = {}
         for asset in release.get("assets", []):
+            if media_dir is not None:
+                culture = media_culture(asset["name"])
+                if culture is None:
+                    print(f"  skip {tag}/{asset['name']}: not a <culture>.zip media asset")
+                    continue
+                media[culture] = media_entry(asset, media_dir / "release.json")
+                continue
+
             version_dir = version_dir_for(tag, asset["name"])
             if version_dir is None:
                 print(f"  skip {tag}/{asset['name']}: no matching version directory")
@@ -170,6 +264,17 @@ def main() -> int:
                 print(f"  updated {target.relative_to(ROOT)}")
             else:
                 print(f"  unchanged {target.relative_to(ROOT)}")
+
+        if media_dir is not None:
+            if not media_dir.is_dir():
+                print(f"  skip {tag}: {media_dir.relative_to(ROOT)} is not a plugin/package directory")
+                continue
+            target = apply_media(media_dir, media)
+            if target is not None:
+                changed.append(target)
+                print(f"  updated {target.relative_to(ROOT)}")
+            else:
+                print(f"  unchanged {media_dir.relative_to(ROOT)}/release.json")
 
     if failed:
         print(f"aborting: {len(failed)} release(s) could not be read: {', '.join(failed)}", file=sys.stderr)

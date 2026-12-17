@@ -22,6 +22,10 @@ on:
       - 'launcher/update/changelog/*.json'
   release:
     types: [published, edited]
+  schedule:
+    # Catch uploads/replacements on an existing release, which GitHub emits no
+    # release event for.
+    - cron: '23 3 * * *'
   workflow_dispatch:
 
 permissions:
