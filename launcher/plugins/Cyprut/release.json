@@ -1,13 +1,13 @@
 {
   "media": {
     "en-US": {
-      "url": "https://github.com/renshengongji/cyprut-assets-dev/releases/download/plugin/Cyprut/media/en-US.zip",
+      "url": "https://github.com/renshengongji/cyprut-assets-dev/releases/download/media/plugin/Cyprut/en-US.zip",
       "hash": "sha256:ae5d3befb0508f2225e98c8a9b58f0539692bc1f785c9e738c6c925d14fc7e2a",
       "size": 343186,
       "lastModified": "2026-12-17T03:53:01Z"
     },
     "zh-Hans": {
-      "url": "https://github.com/renshengongji/cyprut-assets-dev/releases/download/plugin/Cyprut/media/zh-Hans.zip",
+      "url": "https://github.com/renshengongji/cyprut-assets-dev/releases/download/media/plugin/Cyprut/zh-Hans.zip",
       "hash": "sha256:2f9d9cd70194c512b14806c2dc73fe43c1f4085b62161f3a32a5a87de98565d7",
       "size": 1547198,
       "lastModified": "2026-12-17T03:53:01Z"
