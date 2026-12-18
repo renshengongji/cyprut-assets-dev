@@ -1,0 +1,11 @@
+{
+    "author": "renshengongji",
+    "localizations": {
+        "en-US": {
+            "name": "Shared Assets",
+        },
+        "zh-Hans": {
+            "name": "共享资源",
+        }
+    }
+}

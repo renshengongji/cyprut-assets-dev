@@ -1,0 +1,16 @@
+{
+  "media": {
+    "en-US": {
+      "url": "https://github.com/renshengongji/cyprut-assets-dev/releases/download/media/package/Cyprut/renshengongji.equipments/en-US.zip",
+      "hash": "sha256:524c4d3ad935c37ca7c1a8332f9f46b280923071bfe31c8dbe1a08c069c96fcd",
+      "size": 210365,
+      "lastModified": "2026-12-17T04:03:26Z"
+    },
+    "zh-Hans": {
+      "url": "https://github.com/renshengongji/cyprut-assets-dev/releases/download/media/package/Cyprut/renshengongji.equipments/zh-Hans.zip",
+      "hash": "sha256:6fb91b9900c55ddf33263b50bc9882e24e1869ae5a829c7d47f8b6753262777b",
+      "size": 704013,
+      "lastModified": "2026-12-17T04:03:27Z"
+    }
+  }
+}
