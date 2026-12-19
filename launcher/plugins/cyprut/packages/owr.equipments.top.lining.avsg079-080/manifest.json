@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "top",
+    "categoryOrder": 10,
     "localizations": {
         "en-US": {
-            "name": "LI-NING AVSG079 / AVSG080 2012 China Olympic Team Tops (Sleeveless / T-shirt)"
+            "name": "LI-NING AVSG079 / AVSG080 2012 China Olympic Team Tops (Sleeveless / T-shirt)",
+            "categoryName": "Tops"
         },
         "zh-Hans": {
-            "name": "李宁 AVSG079 / AVSG080 2012 中国奥运队上衣（无袖 / 短袖）"
+            "name": "李宁 AVSG079 / AVSG080 2012 中国奥运队上衣（无袖 / 短袖）",
+            "categoryName": "上衣"
         }
     }
 }

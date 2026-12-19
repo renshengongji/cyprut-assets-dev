@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "top",
+    "categoryOrder": 10,
     "localizations": {
         "en-US": {
-            "name": "YONEX BO-11C 2008 China Team Tank Top"
+            "name": "YONEX BO-11C 2008 China Team Tank Top",
+            "categoryName": "Tops"
         },
         "zh-Hans": {
-            "name": "YONEX BO-11C 2008 中国队无袖上衣"
+            "name": "YONEX BO-11C 2008 中国队无袖上衣",
+            "categoryName": "上衣"
         }
     }
 }

@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "shoes",
+    "categoryOrder": 30,
     "localizations": {
         "en-US": {
-            "name": "YONEX 65 Z2 (Sapphire Navy)"
+            "name": "YONEX 65 Z2 (Sapphire Navy)",
+            "categoryName": "Shoes"
         },
         "zh-Hans": {
-            "name": "YONEX 65 Z2（Sapphire Navy）"
+            "name": "YONEX 65 Z2（Sapphire Navy）",
+            "categoryName": "球鞋"
         }
     }
 }

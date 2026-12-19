@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "bottom",
+    "categoryOrder": 20,
     "localizations": {
         "en-US": {
-            "name": "YONEX 15176 (791) 2024 China Team Shorts"
+            "name": "YONEX 15176 (791) 2024 China Team Shorts",
+            "categoryName": "Bottoms"
         },
         "zh-Hans": {
-            "name": "YONEX 15176（791）2024 中国队短裤"
+            "name": "YONEX 15176（791）2024 中国队短裤",
+            "categoryName": "下装"
         }
     }
 }

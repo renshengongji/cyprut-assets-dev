@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "bottom",
+    "categoryOrder": 20,
     "localizations": {
         "en-US": {
-            "name": "YONEX 15081CR (338) Shorts"
+            "name": "YONEX 15081CR (338) Shorts",
+            "categoryName": "Bottoms"
         },
         "zh-Hans": {
-            "name": "YONEX 15081CR（338）短裤"
+            "name": "YONEX 15081CR（338）短裤",
+            "categoryName": "下装"
         }
     }
 }

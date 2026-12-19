@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "top",
+    "categoryOrder": 10,
     "localizations": {
         "en-US": {
-            "name": "YONEX 10003LCWEX Tank Top"
+            "name": "YONEX 10003LCWEX Tank Top",
+            "categoryName": "Tops"
         },
         "zh-Hans": {
-            "name": "YONEX 10003LCWEX 无袖上衣"
+            "name": "YONEX 10003LCWEX 无袖上衣",
+            "categoryName": "上衣"
         }
     }
 }

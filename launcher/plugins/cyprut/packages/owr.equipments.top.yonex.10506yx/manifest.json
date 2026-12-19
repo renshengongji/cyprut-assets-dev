@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "top",
+    "categoryOrder": 10,
     "localizations": {
         "en-US": {
-            "name": "YONEX 10506YX (512) T-shirt"
+            "name": "YONEX 10506YX (512) T-shirt",
+            "categoryName": "Tops"
         },
         "zh-Hans": {
-            "name": "YONEX 10506YX（512）短袖上衣"
+            "name": "YONEX 10506YX（512）短袖上衣",
+            "categoryName": "上衣"
         }
     }
 }

@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "racket",
+    "categoryOrder": 40,
     "localizations": {
         "en-US": {
-            "name": "YONEX ASTROX 77 PRO (752)"
+            "name": "YONEX ASTROX 77 PRO (752)",
+            "categoryName": "Rackets"
         },
         "zh-Hans": {
-            "name": "YONEX ASTROX 77 PRO（752）"
+            "name": "YONEX ASTROX 77 PRO（752）",
+            "categoryName": "球拍"
         }
     }
 }

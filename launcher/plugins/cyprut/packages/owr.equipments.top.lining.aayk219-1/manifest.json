@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "top",
+    "categoryOrder": 10,
     "localizations": {
         "en-US": {
-            "name": "LI-NING AAYK219-1 T-shirt"
+            "name": "LI-NING AAYK219-1 T-shirt",
+            "categoryName": "Tops"
         },
         "zh-Hans": {
-            "name": "李宁 AAYK219-1 短袖上衣"
+            "name": "李宁 AAYK219-1 短袖上衣",
+            "categoryName": "上衣"
         }
     }
 }

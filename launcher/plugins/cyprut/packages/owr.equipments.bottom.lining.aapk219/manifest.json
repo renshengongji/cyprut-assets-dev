@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "bottom",
+    "categoryOrder": 20,
     "localizations": {
         "en-US": {
-            "name": "LI-NING AAPK219 Shorts"
+            "name": "LI-NING AAPK219 Shorts",
+            "categoryName": "Bottoms"
         },
         "zh-Hans": {
-            "name": "LI-NING AAPK219 短裤"
+            "name": "LI-NING AAPK219 短裤",
+            "categoryName": "下装"
         }
     }
 }

@@ -1,11 +1,15 @@
 {
     "author": "renshengongji",
+    "category": "racket",
+    "categoryOrder": 40,
     "localizations": {
         "en-US": {
-            "name": "YONEX VOLTRIC Z-FORCE LTD"
+            "name": "YONEX VOLTRIC Z-FORCE LTD",
+            "categoryName": "Rackets"
         },
         "zh-Hans": {
-            "name": "YONEX VOLTRIC Z-FORCE LTD"
+            "name": "YONEX VOLTRIC Z-FORCE LTD",
+            "categoryName": "球拍"
         }
     }
 }
