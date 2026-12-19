@@ -1,5 +1,7 @@
 {
-    "author": "renshengongji",
+    "authors": [
+        "renshengongji"
+    ],
     "localizations": {
         "en-US": {
             "name": "YONEX BO-31C 2008 China Team Shorts"

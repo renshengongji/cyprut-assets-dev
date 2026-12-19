@@ -1,5 +1,7 @@
 {
-    "author": "renshengongji",
+    "authors": [
+        "renshengongji"
+    ],
     "localizations": {
         "en-US": {
             "name": "YONEX 10506YX (512) T-shirt"

@@ -1,5 +1,7 @@
 {
-    "author": "renshengongji",
+    "authors": [
+        "renshengongji"
+    ],
     "localizations": {
         "en-US": {
             "name": "YONEX 10644 (459) T-shirt"

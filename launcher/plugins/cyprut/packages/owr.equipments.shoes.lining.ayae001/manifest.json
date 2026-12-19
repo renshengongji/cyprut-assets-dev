@@ -1,5 +1,7 @@
 {
-    "author": "renshengongji",
+    "authors": [
+        "renshengongji"
+    ],
     "localizations": {
         "en-US": {
             "name": "LI-NING AYAE001"

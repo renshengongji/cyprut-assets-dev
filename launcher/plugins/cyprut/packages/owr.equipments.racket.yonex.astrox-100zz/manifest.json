@@ -1,5 +1,7 @@
 {
-    "author": "renshengongji",
+    "authors": [
+        "renshengongji"
+    ],
     "localizations": {
         "en-US": {
             "name": "YONEX ASTROX 100ZZ (821)"
