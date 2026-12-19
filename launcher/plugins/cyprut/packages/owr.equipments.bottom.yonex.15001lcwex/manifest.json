@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "bottom",
-    "categoryOrder": 20,
     "localizations": {
         "en-US": {
-            "name": "YONEX 15001LCWEX Shorts",
-            "categoryName": "Bottoms"
+            "name": "YONEX 15001LCWEX Shorts"
         },
         "zh-Hans": {
-            "name": "YONEX 15001LCWEX 短裤",
-            "categoryName": "下装"
+            "name": "YONEX 15001LCWEX 短裤"
         }
     }
 }

@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "racket",
-    "categoryOrder": 40,
     "localizations": {
         "en-US": {
-            "name": "YONEX ARMORTEC 700 (Old)",
-            "categoryName": "Rackets"
+            "name": "YONEX ARMORTEC 700 (Old)"
         },
         "zh-Hans": {
-            "name": "YONEX ARMORTEC 700（Old）",
-            "categoryName": "球拍"
+            "name": "YONEX ARMORTEC 700（Old）"
         }
     }
 }

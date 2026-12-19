@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "bottom",
-    "categoryOrder": 20,
     "localizations": {
         "en-US": {
-            "name": "LI-NING AKSG261 2012 China Olympic Team Shorts",
-            "categoryName": "Bottoms"
+            "name": "LI-NING AKSG261 2012 China Olympic Team Shorts"
         },
         "zh-Hans": {
-            "name": "LI-NING AKSG261 2012 中国奥运队短裤",
-            "categoryName": "下装"
+            "name": "LI-NING AKSG261 2012 中国奥运队短裤"
         }
     }
 }

@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "shared",
-    "categoryOrder": 90,
     "localizations": {
         "en-US": {
             "name": "Shared Assets",
-            "categoryName": "Shared Assets"
         },
         "zh-Hans": {
             "name": "共享资源",
-            "categoryName": "公共资源"
         }
     }
 }

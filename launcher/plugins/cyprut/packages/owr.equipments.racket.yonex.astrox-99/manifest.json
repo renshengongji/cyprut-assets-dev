@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "racket",
-    "categoryOrder": 40,
     "localizations": {
         "en-US": {
-            "name": "YONEX ASTROX 99 (488)",
-            "categoryName": "Rackets"
+            "name": "YONEX ASTROX 99 (488)"
         },
         "zh-Hans": {
-            "name": "YONEX ASTROX 99（488）",
-            "categoryName": "球拍"
+            "name": "YONEX ASTROX 99（488）"
         }
     }
 }

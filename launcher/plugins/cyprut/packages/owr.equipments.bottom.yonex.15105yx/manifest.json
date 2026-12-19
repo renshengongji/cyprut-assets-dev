@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "bottom",
-    "categoryOrder": 20,
     "localizations": {
         "en-US": {
-            "name": "YONEX 15105YX (488) Shorts",
-            "categoryName": "Bottoms"
+            "name": "YONEX 15105YX (488) Shorts"
         },
         "zh-Hans": {
-            "name": "YONEX 15105YX（488）短裤",
-            "categoryName": "下装"
+            "name": "YONEX 15105YX（488）短裤"
         }
     }
 }

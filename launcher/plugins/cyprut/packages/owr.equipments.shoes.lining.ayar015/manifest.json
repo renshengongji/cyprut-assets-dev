@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "shoes",
-    "categoryOrder": 30,
     "localizations": {
         "en-US": {
-            "name": "LI-NING INVINCIBLE ACE (AYAR015)",
-            "categoryName": "Shoes"
+            "name": "LI-NING INVINCIBLE ACE (AYAR015)"
         },
         "zh-Hans": {
-            "name": "LI-NING INVINCIBLE ACE（AYAR015）",
-            "categoryName": "球鞋"
+            "name": "LI-NING INVINCIBLE ACE（AYAR015）"
         }
     }
 }

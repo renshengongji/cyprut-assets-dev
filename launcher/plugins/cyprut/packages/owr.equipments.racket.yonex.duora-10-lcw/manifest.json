@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "racket",
-    "categoryOrder": 40,
     "localizations": {
         "en-US": {
-            "name": "YONEX DUORA 10 LCW",
-            "categoryName": "Rackets"
+            "name": "YONEX DUORA 10 LCW"
         },
         "zh-Hans": {
-            "name": "YONEX DUORA 10 LCW",
-            "categoryName": "球拍"
+            "name": "YONEX DUORA 10 LCW"
         }
     }
 }

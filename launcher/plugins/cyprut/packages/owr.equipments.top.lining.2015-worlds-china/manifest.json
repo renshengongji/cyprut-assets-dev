@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "top",
-    "categoryOrder": 10,
     "localizations": {
         "en-US": {
-            "name": "LI-NING 2015 World Championships China Team Tops (Sleeveless / AAYK104 T-shirt)",
-            "categoryName": "Tops"
+            "name": "LI-NING 2015 World Championships China Team Tops (Sleeveless / AAYK104 T-shirt)"
         },
         "zh-Hans": {
-            "name": "李宁 2015 世锦赛中国队上衣（无袖 / AAYK104 短袖）",
-            "categoryName": "上衣"
+            "name": "李宁 2015 世锦赛中国队上衣（无袖 / AAYK104 短袖）"
         }
     }
 }

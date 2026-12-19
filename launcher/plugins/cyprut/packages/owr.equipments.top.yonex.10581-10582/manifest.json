@@ -1,15 +1,11 @@
 {
     "author": "renshengongji",
-    "category": "top",
-    "categoryOrder": 10,
     "localizations": {
         "en-US": {
-            "name": "YONEX 10581 / 10582 2024 China Team Tops (T-shirt / Sleeveless)",
-            "categoryName": "Tops"
+            "name": "YONEX 10581 / 10582 2024 China Team Tops (T-shirt / Sleeveless)"
         },
         "zh-Hans": {
-            "name": "YONEX 10581 / 10582 2024 中国队上衣（短袖 / 无袖）",
-            "categoryName": "上衣"
+            "name": "YONEX 10581 / 10582 2024 中国队上衣（短袖 / 无袖）"
         }
     }
 }
