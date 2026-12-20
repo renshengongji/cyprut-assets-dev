@@ -6,10 +6,12 @@
     ],
     "localizations": {
         "en-US": {
-            "name": "YONEX 12058B / 12059B 2012 Malaysia Team Tops (T-shirt / Sleeveless)"
+            "name": "YONEX 12058B / 12059B 2012 Malaysia Team Tops",
+            "description": "T-shirt / Sleeveless"
         },
         "zh-Hans": {
-            "name": "YONEX 12058B / 12059B 2012 马来西亚队上衣（短袖 / 无袖）"
+            "name": "YONEX 12058B / 12059B 2012 马来西亚队上衣",
+            "description": "短袖 / 无袖"
         }
     }
 }

@@ -6,10 +6,12 @@
     ],
     "localizations": {
         "en-US": {
-            "name": "LI-NING INVINCIBLE ACE (AYAR015)"
+            "name": "LI-NING INVINCIBLE ACE",
+            "description": "AYAR015"
         },
         "zh-Hans": {
-            "name": "LI-NING INVINCIBLE ACE（AYAR015）"
+            "name": "LI-NING INVINCIBLE ACE",
+            "description": "AYAR015"
         }
     }
 }
