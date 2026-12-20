@@ -98,19 +98,41 @@ def asset_version(asset_name: str) -> str | None:
     return version
 
 
+# Existing release tags/assets still carry the package ids from before the
+# cyprut-team rename. Resolve those ids to the current tree as well.
+LEGACY_PACKAGE_IDS = {
+    "owr.equipments.shared": "cyprut-team.shared",
+}
+LEGACY_PACKAGE_PREFIXES = {
+    "owr.equipments.": "cyprut-team.equipments.",
+}
+
+
+def current_package_id(package_id: str) -> str:
+    if package_id in LEGACY_PACKAGE_IDS:
+        return LEGACY_PACKAGE_IDS[package_id]
+    for legacy, current in LEGACY_PACKAGE_PREFIXES.items():
+        if package_id.startswith(legacy):
+            return current + package_id[len(legacy):]
+    return package_id
+
+
 def package_dir(plugin: str, package_id: str) -> Path | None:
     """Resolve a dotted package id to its leaf directory (tree or legacy flat)."""
     if not plugin or plugin in (".", "..") or "/" in plugin or "\\" in plugin:
         return None
-    segments = package_id.split(".")
-    if not segments or any(not part or part in (".", "..") or "/" in part or "\\" in part for part in segments):
-        return None
     packages_root = ROOT / "launcher" / "plugins" / plugin / "packages"
-    nested = packages_root.joinpath(*segments)
-    if nested.is_dir():
-        return nested
-    flat = packages_root / package_id
-    return flat if flat.is_dir() else None
+    for candidate in dict.fromkeys((package_id, current_package_id(package_id))):
+        segments = candidate.split(".")
+        if not segments or any(not part or part in (".", "..") or "/" in part or "\\" in part for part in segments):
+            return None
+        nested = packages_root.joinpath(*segments)
+        if nested.is_dir():
+            return nested
+        flat = packages_root / candidate
+        if flat.is_dir():
+            return flat
+    return None
 
 
 def package_dirs(plugin_dir: Path) -> list[Path]:
