@@ -6,10 +6,12 @@
     ],
     "localizations": {
         "en-US": {
-            "name": "LI-NING AKSG261 2012 China Olympic Team Shorts"
+            "name": "LI-NING AKSG261 Shorts",
+            "description": "2012 China for London Olympics"
         },
         "zh-Hans": {
-            "name": "LI-NING AKSG261 2012 中国奥运队短裤"
+            "name": "LI-NING AKSG261 短裤",
+            "description": "2012 China for London Olympics"
         }
     }
 }

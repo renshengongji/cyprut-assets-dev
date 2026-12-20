@@ -6,10 +6,12 @@
     ],
     "localizations": {
         "en-US": {
-            "name": "YONEX BO-31C 2008 China Team Shorts"
+            "name": "YONEX BO-31C Shorts",
+            "description": "2008 China"
         },
         "zh-Hans": {
-            "name": "YONEX BO-31C 2008 中国队短裤"
+            "name": "YONEX BO-31C 短裤",
+            "description": "2008 China"
         }
     }
 }

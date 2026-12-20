@@ -6,12 +6,12 @@
     ],
     "localizations": {
         "en-US": {
-            "name": "LI-NING 2015 World Championships China Team Tops",
-            "description": "Sleeveless / AAYK104 T-shirt"
+            "name": "LI-NING Tops (Sleeveless / AAYK104 T-shirt)",
+            "description": "2015F China"
         },
         "zh-Hans": {
-            "name": "李宁 2015 世锦赛中国队上衣",
-            "description": "无袖 / AAYK104 短袖"
+            "name": "李宁 上衣（无袖 / AAYK104 短袖）",
+            "description": "2015F China"
         }
     }
 }
