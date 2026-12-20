@@ -1,4 +1,4 @@
 __pycache__/
 *.pyc
 
-launcher/plugins/*/packages/*/versions/*/release.zip
+launcher/plugins/*/packages/**/versions/*/release.zip

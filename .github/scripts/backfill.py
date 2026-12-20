@@ -23,9 +23,11 @@ a manual edit.
 
 The asset naming convention is v<version>.zip, and one release holds every version
 of a single plugin (tag plugin/<id>), a data package of a plugin
-(tag package/<id>/<package-id>) or the Launcher itself (tag launcher). The ids in
-tags are the directory names exactly: they are kebab-case, matching the folder
-under launcher/plugins (and its packages directory).
+(tag package/<id>/<package-id>) or the Launcher itself (tag launcher). Plugin ids
+are the kebab-case directory names under launcher/plugins. A package id is its
+relative directory path under launcher/plugins/<id>/packages, with directories
+joined by "." (a legacy flat package directory is allowed to use the whole
+dotted id as its name).
 
 Each release kind lives in its own tag namespace so no tag can ever be a path
 prefix of another (git refs cannot be both a file and a directory):
@@ -96,6 +98,28 @@ def asset_version(asset_name: str) -> str | None:
     return version
 
 
+def package_dir(plugin: str, package_id: str) -> Path | None:
+    """Resolve a dotted package id to its leaf directory (tree or legacy flat)."""
+    if not plugin or plugin in (".", "..") or "/" in plugin or "\\" in plugin:
+        return None
+    segments = package_id.split(".")
+    if not segments or any(not part or part in (".", "..") or "/" in part or "\\" in part for part in segments):
+        return None
+    packages_root = ROOT / "launcher" / "plugins" / plugin / "packages"
+    nested = packages_root.joinpath(*segments)
+    if nested.is_dir():
+        return nested
+    flat = packages_root / package_id
+    return flat if flat.is_dir() else None
+
+
+def package_dirs(plugin_dir: Path) -> list[Path]:
+    packages_root = plugin_dir / "packages"
+    if not packages_root.is_dir():
+        return []
+    return sorted(path.parent for path in packages_root.rglob("manifest.json") if path.is_file())
+
+
 def version_dir_for(tag: str, asset_name: str) -> Path | None:
     """Map tag + asset name onto the directory that holds this version."""
     version = asset_version(asset_name)
@@ -114,7 +138,8 @@ def version_dir_for(tag: str, asset_name: str) -> Path | None:
         if len(parts) != 2 or not all(parts):
             return None
         plugin, package = parts
-        return ROOT / "launcher" / "plugins" / plugin / "packages" / package / "versions" / version
+        entity = package_dir(plugin, package)
+        return None if entity is None else entity / "versions" / version
     return None
 
 
@@ -133,7 +158,7 @@ def media_entity_dir_for(tag: str) -> Path | None:
         parts = tag[len("media/package/"):].split("/")
         if len(parts) == 2 and all(parts):
             plugin, package = parts
-            return ROOT / "launcher" / "plugins" / plugin / "packages" / package
+            return package_dir(plugin, package)
         return None
 
 
@@ -278,10 +303,8 @@ def version_dirs():
         packages_root = plugin_dir / "packages"
         if not packages_root.is_dir():
             continue
-        for package_dir in sorted(packages_root.iterdir()):
-            if not package_dir.is_dir():
-                continue
-            versions_root = package_dir / "versions"
+        for directory in package_dirs(plugin_dir):
+            versions_root = directory / "versions"
             if versions_root.is_dir():
                 for version_dir in sorted(versions_root.iterdir()):
                     if version_dir.is_dir():
@@ -300,9 +323,7 @@ def entity_dirs():
         packages_root = plugin_dir / "packages"
         if not packages_root.is_dir():
             continue
-        for package_dir in sorted(packages_root.iterdir()):
-            if package_dir.is_dir():
-                yield package_dir
+        yield from package_dirs(plugin_dir)
 
 
 def main() -> int:
