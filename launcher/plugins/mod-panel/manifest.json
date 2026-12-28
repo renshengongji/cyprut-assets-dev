@@ -10,16 +10,15 @@
                 "hotkeys": [
                     {
                         "keys": [
-                            "keyboard:Tab"
+                            "keyboard:F2"
                         ],
-                        "description": "Toggle MOD panel (sample)"
+                        "description": "Toggle MOD panel"
                     },
                     {
                         "keys": [
-                            "keyboard:LeftShift",
                             "keyboard:Tab"
                         ],
-                        "description": "Switch keyboard map view (sample)"
+                        "description": "Switch panel page"
                     }
                 ]
             }
@@ -31,16 +30,15 @@
                 "hotkeys": [
                     {
                         "keys": [
-                            "keyboard:Tab"
+                            "keyboard:F2"
                         ],
-                        "description": "开关 MOD 面板（示例）"
+                        "description": "开关 MOD 面板"
                     },
                     {
                         "keys": [
-                            "keyboard:LeftShift",
                             "keyboard:Tab"
                         ],
-                        "description": "切换键盘映射视图（示例）"
+                        "description": "切换面板页面"
                     }
                 ]
             }
