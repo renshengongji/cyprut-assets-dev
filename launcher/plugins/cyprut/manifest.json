@@ -1,156 +1,199 @@
 {
-    "authors": [
-        "renshengongji"
-    ],
-    "path": "Cyprut\\",
-    "packagePath": "Cyprut\\userdata\\packages",
-    "docs": "docs",
-    "guide": {
-        "videos": [
-            {
-                "url": "https://search.bilibili.com/all?keyword=Pure%20Badminton",
-                "localizations": {
-                    "zh-Hans": {
-                        "title": "第一人称视角开启与设置教程（示例链接）",
-                        "description": "演示开启第一人称、调整视角位置与鼠标灵敏度"
-                    },
-                    "en-US": {
-                        "title": "First-Person View Setup Tutorial (sample link)",
-                        "url": "https://www.youtube.com/results?search_query=Pure+Badminton",
-                        "description": "How to enable first person and tune position & sensitivity"
-                    }
-                }
-            },
-            {
-                "url": "https://www.bilibili.com/",
-                "localizations": {
-                    "zh-Hans": {
-                        "title": "自由视角与镜头模式说明（示例链接）"
-                    },
-                    "en-US": {
-                        "title": "Free Camera & Rotation Modes (sample link)",
-                        "url": "https://www.youtube.com/"
-                    }
-                }
-            }
-        ],
-        "hotkeys": [
-            {
-                "keys": [
-                    "keyboard:P"
-                ],
-                "localizations": {
-                    "zh-Hans": {
-                        "description": "打开 / 关闭菜单"
-                    },
-                    "en-US": {
-                        "description": "Toggle menu"
-                    }
-                }
-            },
-            {
-                "keys": [
-                    "keyboard:LeftCtrl",
-                    "keyboard:F"
-                ],
-                "localizations": {
-                    "zh-Hans": {
-                        "description": "开关第一人称视角（示例）"
-                    },
-                    "en-US": {
-                        "description": "Toggle first-person view (sample)"
-                    }
-                }
-            },
-            {
-                "keys": [
-                    "mouse:Left"
-                ],
-                "localizations": {
-                    "zh-Hans": {
-                        "description": "视角快捷动作（示例）"
-                    },
-                    "en-US": {
-                        "description": "Quick camera action (sample)"
-                    }
-                }
-            },
-            {
-                "keys": [
-                    "keyboard:LeftAlt",
-                    "mouse:Right"
-                ],
-                "localizations": {
-                    "zh-Hans": {
-                        "description": "键鼠组合重置镜头（示例）"
-                    },
-                    "en-US": {
-                        "description": "Reset camera combo (sample)"
-                    }
-                }
-            },
-            {
-                "keys": [
-                    "keyboard:Space"
-                ],
-                "localizations": {
-                    "zh-Hans": {
-                        "description": "复位镜头参数（示例）"
-                    },
-                    "en-US": {
-                        "description": "Reset camera parameters (sample)"
-                    }
-                }
-            },
-            {
-                "keys": [
-                    "keyboard:UpArrow"
-                ],
-                "localizations": {
-                    "zh-Hans": {
-                        "description": "视角向上微调（示例）"
-                    },
-                    "en-US": {
-                        "description": "Tilt camera up (sample)"
-                    }
-                }
-            },
-            {
-                "keys": [
-                    "mouse:Middle"
-                ],
-                "localizations": {
-                    "zh-Hans": {
-                        "description": "中键视角功能（示例）"
-                    },
-                    "en-US": {
-                        "description": "Middle mouse camera action (sample)"
-                    }
-                }
-            },
-            {
-                "keys": [
-                    "gamepad:South"
-                ],
-                "localizations": {
-                    "zh-Hans": {
-                        "description": "手柄确认键示例"
-                    },
-                    "en-US": {
-                        "description": "Gamepad confirm (sample)"
-                    }
-                }
-            }
-        ]
-    },
-    "localizations": {
-        "en-US": {
-            "name": "Cyprut",
-            "description": "a many features mod menu"
+  "authors": [
+    "renshengongji"
+  ],
+  "path": "Cyprut\\",
+  "packagePath": "Cyprut\\userdata\\packages",
+  "docs": "docs",
+  "guide": {
+    "videos": [
+      {
+        "url": "https://www.youtube.com/results?search_query=Pure+Badminton",
+        "localizations": {
+          "zh-Hans": {
+            "title": "第一人称视角开启与设置教程（示例链接）",
+            "description": "演示开启第一人称、调整视角位置与鼠标灵敏度",
+            "url": "https://search.bilibili.com/all?keyword=Pure%20Badminton"
+          },
+          "en-US": {
+            "title": "First-Person View Setup Tutorial (sample link)",
+            "description": "How to enable first person and tune position & sensitivity"
+          }
         },
-        "zh-Hans": {
-            "name": "Cyprut",
-            "description": "一个什么东西都塞了进去的模组菜单"
+        "title": "First-Person View Setup Tutorial (sample link)",
+        "description": "How to enable first person and tune position & sensitivity"
+      },
+      {
+        "url": "https://www.youtube.com/",
+        "localizations": {
+          "zh-Hans": {
+            "title": "自由视角与镜头模式说明（示例链接）",
+            "url": "https://www.bilibili.com/"
+          },
+          "en-US": {
+            "title": "Free Camera & Rotation Modes (sample link)"
+          }
+        },
+        "title": "Free Camera & Rotation Modes (sample link)"
+      }
+    ],
+    "hotkeys": [
+      {
+        "keys": [
+          "keyboard:LeftCtrl",
+          "keyboard:F"
+        ],
+        "localizations": {
+          "zh-Hans": {
+            "description": "开关第一人称视角（示例）"
+          },
+          "en-US": {
+            "description": "Toggle first-person view (sample)"
+          }
+        },
+        "group": "camera"
+      },
+      {
+        "keys": [
+          "keyboard:Space"
+        ],
+        "localizations": {
+          "zh-Hans": {
+            "description": "复位镜头参数（示例）"
+          },
+          "en-US": {
+            "description": "Reset camera parameters (sample)"
+          }
+        },
+        "group": "camera"
+      },
+      {
+        "keys": [
+          "keyboard:UpArrow"
+        ],
+        "localizations": {
+          "zh-Hans": {
+            "description": "视角向上微调（示例）"
+          },
+          "en-US": {
+            "description": "Tilt camera up (sample)"
+          }
+        },
+        "group": "camera"
+      },
+      {
+        "keys": [
+          "mouse:Left"
+        ],
+        "localizations": {
+          "zh-Hans": {
+            "description": "视角快捷动作（示例）"
+          },
+          "en-US": {
+            "description": "Quick camera action (sample)"
+          }
+        },
+        "group": "mouse"
+      },
+      {
+        "keys": [
+          "keyboard:LeftAlt",
+          "mouse:Right"
+        ],
+        "localizations": {
+          "zh-Hans": {
+            "description": "键鼠组合重置镜头（示例）"
+          },
+          "en-US": {
+            "description": "Reset camera combo (sample)"
+          }
+        },
+        "group": "mouse"
+      },
+      {
+        "keys": [
+          "mouse:Middle"
+        ],
+        "localizations": {
+          "zh-Hans": {
+            "description": "中键视角功能（示例）"
+          },
+          "en-US": {
+            "description": "Middle mouse camera action (sample)"
+          }
+        },
+        "group": "mouse"
+      },
+      {
+        "keys": [
+          "keyboard:P"
+        ],
+        "localizations": {
+          "zh-Hans": {
+            "description": "打开 / 关闭菜单"
+          },
+          "en-US": {
+            "description": "Toggle menu"
+          }
+        },
+        "group": "general"
+      },
+      {
+        "keys": [
+          "gamepad:South"
+        ],
+        "localizations": {
+          "zh-Hans": {
+            "description": "手柄确认键示例"
+          },
+          "en-US": {
+            "description": "Gamepad confirm (sample)"
+          }
+        },
+        "group": "general"
+      }
+    ],
+    "hotkeyGroups": {
+      "camera": {
+        "title": "Camera & View",
+        "icon": "CameraAlt",
+        "color": "sky",
+        "localizations": {
+          "zh-Hans": {
+            "title": "视角与镜头"
+          }
         }
+      },
+      "mouse": {
+        "title": "Mouse Controls",
+        "icon": "Mouse",
+        "color": "teal",
+        "localizations": {
+          "zh-Hans": {
+            "title": "鼠标操作"
+          }
+        }
+      },
+      "general": {
+        "title": "Menu & Gamepad",
+        "icon": "Menu",
+        "color": "amber",
+        "localizations": {
+          "zh-Hans": {
+            "title": "菜单与手柄"
+          }
+        }
+      }
     }
+  },
+  "localizations": {
+    "en-US": {
+      "name": "Cyprut",
+      "description": "a many features mod menu"
+    },
+    "zh-Hans": {
+      "name": "Cyprut",
+      "description": "一个什么东西都塞了进去的模组菜单"
+    }
+  }
 }
