@@ -8,11 +8,141 @@
     "localizations": {
         "en-US": {
             "name": "Cyprut",
-            "description": "a many features mod menu"
+            "description": "a many features mod menu",
+            "guide": {
+                "videos": [
+                    {
+                        "title": "First-Person View Setup Tutorial (sample link)",
+                        "description": "How to enable first person and tune position & sensitivity",
+                        "url": "https://www.youtube.com/results?search_query=Pure+Badminton"
+                    },
+                    {
+                        "title": "Free Camera & Rotation Modes (sample link)",
+                        "url": "https://www.youtube.com/"
+                    }
+                ],
+                "hotkeys": [
+                    {
+                        "keys": [
+                            "keyboard:P"
+                        ],
+                        "description": "Toggle menu"
+                    },
+                    {
+                        "keys": [
+                            "keyboard:LeftCtrl",
+                            "keyboard:F"
+                        ],
+                        "description": "Toggle first-person view (sample)"
+                    },
+                    {
+                        "keys": [
+                            "mouse:Left"
+                        ],
+                        "description": "Quick camera action (sample)"
+                    },
+                    {
+                        "keys": [
+                            "keyboard:LeftAlt",
+                            "mouse:Right"
+                        ],
+                        "description": "Reset camera combo (sample)"
+                    },
+                    {
+                        "keys": [
+                            "keyboard:Space"
+                        ],
+                        "description": "Reset camera parameters (sample)"
+                    },
+                    {
+                        "keys": [
+                            "keyboard:UpArrow"
+                        ],
+                        "description": "Tilt camera up (sample)"
+                    },
+                    {
+                        "keys": [
+                            "mouse:Middle"
+                        ],
+                        "description": "Middle mouse camera action (sample)"
+                    },
+                    {
+                        "keys": [
+                            "gamepad:South"
+                        ],
+                        "description": "Gamepad confirm (sample)"
+                    }
+                ]
+            }
         },
         "zh-Hans": {
             "name": "Cyprut",
-            "description": "一个什么东西都塞了进去的模组菜单"
+            "description": "一个什么东西都塞了进去的模组菜单",
+            "guide": {
+                "videos": [
+                    {
+                        "title": "第一人称视角开启与设置教程（示例链接）",
+                        "description": "演示开启第一人称、调整视角位置与鼠标灵敏度",
+                        "url": "https://search.bilibili.com/all?keyword=Pure%20Badminton"
+                    },
+                    {
+                        "title": "自由视角与镜头模式说明（示例链接）",
+                        "url": "https://www.bilibili.com/"
+                    }
+                ],
+                "hotkeys": [
+                    {
+                        "keys": [
+                            "keyboard:P"
+                        ],
+                        "description": "打开 / 关闭菜单"
+                    },
+                    {
+                        "keys": [
+                            "keyboard:LeftCtrl",
+                            "keyboard:F"
+                        ],
+                        "description": "开关第一人称视角（示例）"
+                    },
+                    {
+                        "keys": [
+                            "mouse:Left"
+                        ],
+                        "description": "视角快捷动作（示例）"
+                    },
+                    {
+                        "keys": [
+                            "keyboard:LeftAlt",
+                            "mouse:Right"
+                        ],
+                        "description": "键鼠组合重置镜头（示例）"
+                    },
+                    {
+                        "keys": [
+                            "keyboard:Space"
+                        ],
+                        "description": "复位镜头参数（示例）"
+                    },
+                    {
+                        "keys": [
+                            "keyboard:UpArrow"
+                        ],
+                        "description": "视角向上微调（示例）"
+                    },
+                    {
+                        "keys": [
+                            "mouse:Middle"
+                        ],
+                        "description": "中键视角功能（示例）"
+                    },
+                    {
+                        "keys": [
+                            "gamepad:South"
+                        ],
+                        "description": "手柄确认键示例"
+                    }
+                ]
+            }
         }
     }
 }
