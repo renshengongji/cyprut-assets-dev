@@ -2,46 +2,44 @@
     "authors": [
         "waneone"
     ],
+    "guide": {
+        "hotkeys": [
+            {
+                "keys": [
+                    "keyboard:F2"
+                ],
+                "localizations": {
+                    "zh-Hans": {
+                        "description": "开关 MOD 面板"
+                    },
+                    "en-US": {
+                        "description": "Toggle MOD panel"
+                    }
+                }
+            },
+            {
+                "keys": [
+                    "keyboard:Tab"
+                ],
+                "localizations": {
+                    "zh-Hans": {
+                        "description": "切换面板页面"
+                    },
+                    "en-US": {
+                        "description": "Switch panel page"
+                    }
+                }
+            }
+        ]
+    },
     "localizations": {
         "en-US": {
             "name": "MOD Panel",
-            "description": "In-game MOD panel: lists loaded mods with their versions, DLLs, GUIDs and hotkeys, plus a live keyboard map that highlights keys and shows what each one does.",
-            "guide": {
-                "hotkeys": [
-                    {
-                        "keys": [
-                            "keyboard:F2"
-                        ],
-                        "description": "Toggle MOD panel"
-                    },
-                    {
-                        "keys": [
-                            "keyboard:Tab"
-                        ],
-                        "description": "Switch panel page"
-                    }
-                ]
-            }
+            "description": "In-game MOD panel: lists loaded mods with their versions, DLLs, GUIDs and hotkeys, plus a live keyboard map that highlights keys and shows what each one does."
         },
         "zh-Hans": {
             "name": "MOD 面板",
-            "description": "游戏内 MOD 面板：列出已加载 mod 的版本、DLL、GUID 和各自快捷键，并用键盘图实时高亮按键、显示每个键的功能。",
-            "guide": {
-                "hotkeys": [
-                    {
-                        "keys": [
-                            "keyboard:F2"
-                        ],
-                        "description": "开关 MOD 面板"
-                    },
-                    {
-                        "keys": [
-                            "keyboard:Tab"
-                        ],
-                        "description": "切换面板页面"
-                    }
-                ]
-            }
+            "description": "游戏内 MOD 面板：列出已加载 mod 的版本、DLL、GUID 和各自快捷键，并用键盘图实时高亮按键、显示每个键的功能。"
         }
     }
 }
