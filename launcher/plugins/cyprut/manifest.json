@@ -11,7 +11,7 @@
     "hotkeys": [
       {
         "title": "Camera & View",
-        "icon": "CameraAlt",
+        "icon": "ms:camera_alt",
         "hotkeys": [
           { "keys": ["keyboard:LeftCtrl", "keyboard:F"], "description": "Toggle first-person view (sample)", "localizations": { "zh-Hans": { "description": "开关第一人称视角（示例）" } } },
           { "keys": ["keyboard:Space"], "description": "Reset camera parameters (sample)", "localizations": { "zh-Hans": { "description": "复位镜头参数（示例）" } } },
@@ -21,7 +21,7 @@
       },
       {
         "title": "Mouse Controls",
-        "icon": "MouseLeftClickOutline",
+        "icon": "mdi:mouse-left-click-outline",
         "hotkeys": [
           { "keys": ["mouse:Left"], "description": "Quick camera action (sample)", "localizations": { "zh-Hans": { "description": "视角快捷动作（示例）" } } },
           { "keys": ["keyboard:LeftAlt", "mouse:Right"], "description": "Reset camera combo (sample)", "localizations": { "zh-Hans": { "description": "键鼠组合重置镜头（示例）" } } },
@@ -31,7 +31,7 @@
       },
       {
         "title": "Menu & Gamepad",
-        "icon": "Menu",
+        "icon": "ms:menu",
         "hotkeys": [
           { "keys": ["keyboard:P"], "description": "Toggle menu", "localizations": { "zh-Hans": { "description": "打开 / 关闭菜单" } } },
           { "keys": ["gamepad:South"], "description": "Gamepad confirm (sample)", "localizations": { "zh-Hans": { "description": "手柄确认键示例" } } }
