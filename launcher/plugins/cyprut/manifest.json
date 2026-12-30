@@ -1,44 +1,18 @@
 {
-  "authors": ["renshengongji"],
-  "path": "Cyprut\\",
-  "packagePath": "Cyprut\\userdata\\packages",
-  "docs": "docs",
-  "guide": {
-    "videos": [
-      { "url": "https://www.youtube.com/results?search_query=Pure+Badminton", "title": "First-Person View Setup Tutorial (sample link)", "description": "How to enable first person and tune position & sensitivity", "localizations": { "zh-Hans": { "title": "第一人称视角开启与设置教程（示例链接）", "description": "演示开启第一人称、调整视角位置与鼠标灵敏度", "url": "https://search.bilibili.com/all?keyword=Pure%20Badminton" } } },
-      { "url": "https://www.youtube.com/", "title": "Free Camera & Rotation Modes (sample link)", "localizations": { "zh-Hans": { "title": "自由视角与镜头模式说明（示例链接）", "url": "https://www.bilibili.com/" } } }
+    "authors": [
+        "renshengongji"
     ],
-    "hotkeys": [
-      {
-        "title": "Camera & View",
-        "icon": "ms:camera_alt",
-        "hotkeys": [
-          { "keys": ["keyboard:LeftCtrl", "keyboard:F"], "description": "Toggle first-person view (sample)", "localizations": { "zh-Hans": { "description": "开关第一人称视角（示例）" } } },
-          { "keys": ["keyboard:Space"], "description": "Reset camera parameters (sample)", "localizations": { "zh-Hans": { "description": "复位镜头参数（示例）" } } },
-          { "keys": ["keyboard:UpArrow"], "description": "Tilt camera up (sample)", "localizations": { "zh-Hans": { "description": "视角向上微调（示例）" } } }
-        ],
-        "localizations": { "zh-Hans": { "title": "视角与镜头" } }
-      },
-      {
-        "title": "Mouse Controls",
-        "icon": "mdi:mouse-left-click-outline",
-        "hotkeys": [
-          { "keys": ["mouse:Left"], "description": "Quick camera action (sample)", "localizations": { "zh-Hans": { "description": "视角快捷动作（示例）" } } },
-          { "keys": ["keyboard:LeftAlt", "mouse:Right"], "description": "Reset camera combo (sample)", "localizations": { "zh-Hans": { "description": "键鼠组合重置镜头（示例）" } } },
-          { "keys": ["mouse:Middle"], "description": "Middle mouse camera action (sample)", "localizations": { "zh-Hans": { "description": "中键视角功能（示例）" } } }
-        ],
-        "localizations": { "zh-Hans": { "title": "鼠标操作" } }
-      },
-      {
-        "title": "Menu & Gamepad",
-        "icon": "ms:menu",
-        "hotkeys": [
-          { "keys": ["keyboard:P"], "description": "Toggle menu", "localizations": { "zh-Hans": { "description": "打开 / 关闭菜单" } } },
-          { "keys": ["gamepad:South"], "description": "Gamepad confirm (sample)", "localizations": { "zh-Hans": { "description": "手柄确认键示例" } } }
-        ],
-        "localizations": { "zh-Hans": { "title": "菜单与手柄" } }
-      }
-    ]
-  },
-  "localizations": { "en-US": { "name": "Cyprut", "description": "a many features mod menu" }, "zh-Hans": { "name": "Cyprut", "description": "一个什么东西都塞了进去的模组菜单" } }
+    "path": "Cyprut\\",
+    "packagePath": "Cyprut\\userdata\\packages",
+    "docs": "docs",
+    "localizations": {
+        "en-US": {
+            "name": "Cyprut",
+            "description": "a many features mod menu"
+        },
+        "zh-Hans": {
+            "name": "Cyprut",
+            "description": "一个什么东西都塞了进去的模组菜单"
+        }
+    }
 }
