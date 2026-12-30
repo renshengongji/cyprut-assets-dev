@@ -5,6 +5,225 @@
     "path": "Cyprut\\",
     "packagePath": "Cyprut\\userdata\\packages",
     "docs": "docs",
+    "guide": {
+        "hotkeys": [
+            {
+                "title": "Menu",
+                "icon": "ms:menu",
+                "hotkeys": [
+                    {
+                        "keys": ["keyboard:P"],
+                        "description": "Toggle menu",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "打开 / 关闭菜单"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:Delete"],
+                        "description": "Delete selected item in focused list (e.g. profiles)",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "删除聚焦列表中的选中项（如配置档案）"
+                            }
+                        }
+                    }
+                ],
+                "localizations": {
+                    "zh-Hans": {
+                        "title": "菜单"
+                    }
+                }
+            },
+            {
+                "title": "Free Camera",
+                "icon": "ms:control_camera",
+                "hotkeys": [
+                    {
+                        "keys": ["mouse:Mouse"],
+                        "description": "Rotate view (move mouse while menu is closed)",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "移动鼠标旋转视角（关闭菜单时）"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:W"],
+                        "description": "Move forward",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向前移动"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:S"],
+                        "description": "Move backward",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向后移动"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:A"],
+                        "description": "Move left",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向左移动"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:D"],
+                        "description": "Move right",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向右移动"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:Space"],
+                        "description": "Move up",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向上移动"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:LeftShift"],
+                        "description": "Move down",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向下移动"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:LeftCtrl"],
+                        "description": "Hold to boost movement speed",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "按住加速移动"
+                            }
+                        }
+                    }
+                ],
+                "localizations": {
+                    "zh-Hans": {
+                        "title": "自由视角"
+                    }
+                }
+            },
+            {
+                "title": "Flight",
+                "icon": "ms:flight_takeoff",
+                "hotkeys": [
+                    {
+                        "keys": ["keyboard:W"],
+                        "description": "Fly forward",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向前飞行"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:S"],
+                        "description": "Fly backward",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向后飞行"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:A"],
+                        "description": "Fly left",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向左飞行"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:D"],
+                        "description": "Fly right",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向右飞行"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:Space"],
+                        "description": "Fly up",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向上飞行"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:LeftShift"],
+                        "description": "Fly down",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "向下飞行"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:LeftCtrl"],
+                        "description": "Hold to boost flight speed",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "按住加速飞行"
+                            }
+                        }
+                    }
+                ],
+                "localizations": {
+                    "zh-Hans": {
+                        "title": "飞行"
+                    }
+                }
+            },
+            {
+                "title": "Key Binding Capture",
+                "icon": "ms:keyboard",
+                "hotkeys": [
+                    {
+                        "keys": ["keyboard:Escape"],
+                        "description": "Cancel key capture (keep current binding)",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "取消按键捕获（保留原绑定）"
+                            }
+                        }
+                    },
+                    {
+                        "keys": ["keyboard:Delete"],
+                        "description": "Clear binding during capture (unbind)",
+                        "localizations": {
+                            "zh-Hans": {
+                                "description": "按键捕获时清除绑定（设为无）"
+                            }
+                        }
+                    }
+                ],
+                "localizations": {
+                    "zh-Hans": {
+                        "title": "按键绑定设置"
+                    }
+                }
+            }
+        ]
+    },
     "localizations": {
         "en-US": {
             "name": "Cyprut",
