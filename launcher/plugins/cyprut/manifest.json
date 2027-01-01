@@ -6,6 +6,17 @@
     "packagePath": "Cyprut\\userdata\\packages",
     "docs": "docs",
     "guide": {
+        "videos": [
+            {
+                "title": "First-Person View Tutorial",
+                "url": "https://streamable.com/j6nqft",
+                "localizations": {
+                    "zh-Hans": {
+                        "title": "第一人称视角教程"
+                    }
+                }
+            }
+        ],
         "hotkeys": [
             {
                 "title": "Menu",
